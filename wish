@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b20">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.loli.net/css2?family=ZCOOL+KuaiLe&display=swap&text=%E3%80%80%E3%80%81%E3%80%82%E4%B8%80%E4%B8%8B%E4%B8%8D%E4%B8%93%E4%B8%9D%E4%B8%AA%E4%B8%BA%E4%B9%88%E4%B9%8E%E4%B9%90%E4%B9%9F%E4%BA%86%E4%BA%8B%E4%BA%91%E4%BA%AE%E4%BA%BA%E4%BB%8A%E4%BB%A5%E4%BC%9A%E4%BD%8E%E4%BD%A0%E4%BF%A1%E5%81%9A%E5%81%B6%E5%81%B7%E5%82%AC%E5%83%8F%E5%84%BF%E5%85%89%E5%85%A8%E5%85%B3%E5%86%8D%E5%86%99%E5%87%BA%E5%87%BB%E5%88%9A%E5%88%B0%E5%8E%BB%E5%8F%8C%E5%8F%91%E5%8F%98%E5%8F%A3%E5%8F%AA%E5%8F%AF%E5%90%83%E5%90%8E%E5%90%A7%E5%90%AF%E5%90%B9%E5%91%80%E5%95%A6%E5%96%9C%E5%9B%9E%E5%9B%B4%E5%9C%86%E5%9C%A8%E5%9C%B0%E5%A4%A7%E5%A4%A9%E5%A4%B4%E5%A5%BD%E5%AD%90%E5%AE%8C%E5%AF%B9%E5%B0%81%E5%B0%8F%E5%B0%94%E5%B0%B1%E5%B0%BD%E5%B1%82%E5%B2%81%E5%B7%B1%E5%B8%AE%E5%B8%B8%E5%B9%B6%E5%B9%BC%E5%BA%94%E5%BC%80%E5%BE%80%E5%BE%85%E5%BE%97%E5%BF%83%E5%BF%85%E5%BF%AB%E5%BF%B5%E6%80%A5%E6%80%BB%E6%82%84%E6%83%8A%E6%83%B3%E6%84%BF%E6%85%A2%E6%88%90%E6%88%96%E6%89%93%E6%8A%8A%E6%8A%AC%E6%8A%B1%E6%8A%B5%E6%8B%86%E6%8C%89%E6%8F%89%E6%95%B4%E6%96%B0%E6%96%B9%E6%97%A5%E6%97%B6%E6%98%9F%E6%98%AF%E6%99%9A%E6%99%AF%E6%99%B6%E6%9A%96%E6%9C%89%E6%9C%9B%E6%9C%9F%E6%9C%AC%E6%9C%B5%E6%9D%A5%E6%9F%94%E6%A0%B7%E6%AC%A2%E6%AD%87%E6%AD%A3%E6%AE%B5%E6%AF%8F%E6%B2%B3%E6%B8%A9%E7%82%89%E7%82%B9%E7%83%9B%E7%84%B6%E7%87%83%E7%88%B1%E7%89%87%E7%94%9C%E7%94%9F%E7%9A%84%E7%9C%8B%E7%9C%9F%E7%9C%A8%E7%9C%BC%E7%9D%80%E7%A2%8E%E7%A5%9D%E7%A6%8F%E7%A9%BA%E7%AA%9D%E7%AC%91%E7%AC%AC%E7%AD%89%E7%AE%97%E7%AE%A1%E7%B3%95%E7%B3%96%E7%B4%AF%E7%BA%B5%E7%BB%88%E7%BB%99%E7%BB%A7%E7%BB%AD%E7%BB%B5%E7%BD%90%E8%81%8A%E8%83%8C%E8%83%BD%E8%87%AA%E8%9B%8B%E8%9C%A1%E8%A2%8B%E8%A2%AB%E8%A3%85%E8%A6%81%E8%A7%81%E8%AE%A9%E8%AE%B0%E8%AE%B8%E8%AF%9D%E8%AF%B4%E8%AF%BB%E8%B0%81%E8%B5%B7%E8%B7%AF%E8%B9%AD%E8%BA%AB%E8%BD%A6%E8%BD%AF%E8%BD%BB%E8%BE%B9%E8%BE%BE%E8%BF%87%E8%BF%90%E8%BF%91%E8%BF%99%E8%BF%9B%E8%BF%9E%E9%80%81%E9%80%90%E9%81%8D%E9%83%BD%E9%87%8C%E9%87%8D%E9%93%B6%E9%94%AE%E9%95%BF%E9%97%A8%E9%97%AA%E9%97%AD%E9%97%B4%E9%98%85%E9%9A%BE%E9%9B%A8%E9%9D%A0%E9%9F%B3%E9%A2%97%E9%A3%8E%EF%BC%81%EF%BC%8C%EF%BC%9B%EF%BD%9E">
+  <title>星河生日祝福</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --cute-font: "ZCOOL KuaiLe", "Yuanti SC", "STYuanti-SC", "YouYuan", "幼圆", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-family: "Avenir Next", Avenir, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #090b20;
+      color: #fff;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body, .universe, .universe *, .music-toggle {
+      -webkit-tap-highlight-color: transparent;
+      -webkit-touch-callout: none;
+    }
+
+    .universe, .music-toggle {
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    ::selection {
+      background: rgba(199, 160, 255, .3);
+      color: #fff;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 50% 50%, rgba(37, 39, 93, .3), transparent 56%),
+        radial-gradient(ellipse at 20% 85%, rgba(31, 31, 95, .3), transparent 42%),
+        #090b20;
+    }
+
+    .universe {
+      position: relative;
+      display: grid;
+      width: 100%;
+      min-height: 100svh;
+      overflow: hidden;
+      isolation: isolate;
+      place-items: center;
+      cursor: pointer;
+      touch-action: manipulation;
+      background:
+        radial-gradient(ellipse at 50% 50%, rgba(80, 57, 138, .1), transparent 62%),
+        radial-gradient(ellipse at center, transparent 34%, rgba(4, 5, 20, .26) 100%);
+    }
+
+    .universe:focus-visible {
+      outline: 2px solid rgba(233, 198, 255, .65);
+      outline-offset: -6px;
+    }
+
+    #stars {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .music-toggle {
+      position: fixed;
+      z-index: 5;
+      top: max(16px, env(safe-area-inset-top));
+      right: max(16px, env(safe-area-inset-right));
+      display: grid;
+      width: 40px;
+      height: 40px;
+      place-items: center;
+      padding: 0;
+      border: 1px solid rgba(237, 211, 255, .26);
+      border-radius: 50%;
+      background: rgba(28, 23, 58, .48);
+      box-shadow: 0 0 18px rgba(166, 129, 255, .16), inset 0 0 12px rgba(235, 205, 255, .06);
+      color: rgba(246, 232, 255, .88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      cursor: pointer;
+      transition: border-color .3s ease, background .3s ease, box-shadow .3s ease, transform .3s ease;
+    }
+
+    .music-toggle:hover {
+      border-color: rgba(255, 224, 179, .55);
+      background: rgba(46, 37, 86, .62);
+      transform: scale(1.05);
+    }
+
+    .music-toggle:focus-visible {
+      outline: 2px solid rgba(233, 198, 255, .8);
+      outline-offset: 3px;
+    }
+
+    .music-toggle svg {
+      width: 19px;
+      height: 19px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .music-toggle .icon-off { display: none; }
+    .music-toggle.is-muted .icon-on { display: none; }
+    .music-toggle.is-muted .icon-off { display: block; }
+    .music-toggle.is-muted { color: rgba(226, 211, 255, .45); }
+
+    .music-toggle.is-playing {
+      border-color: rgba(255, 224, 179, .42);
+      box-shadow: 0 0 22px rgba(255, 206, 150, .2), inset 0 0 12px rgba(255, 224, 179, .08);
+      color: #ffe7c2;
+    }
+
+    .nebula {
+      position: absolute;
+      z-index: -1;
+      width: min(90vw, 1000px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      opacity: .12;
+      filter: blur(72px);
+      pointer-events: none;
+      background:
+        conic-gradient(from 25deg, transparent, rgba(102, 76, 195, .85) 13%, rgba(238, 120, 177, .72) 20%, rgba(86, 91, 207, .8) 33%, transparent 48%, rgba(76, 143, 204, .7) 62%, transparent 73%),
+        radial-gradient(ellipse, rgba(167, 127, 255, .24), transparent 65%);
+      animation: nebula-drift 42s linear infinite;
+    }
+
+    .intro {
+      position: absolute;
+      top: clamp(35px, 8vh, 78px);
+      width: 100%;
+      padding: 0 20px;
+      text-align: center;
+      transition: opacity .75s ease, transform .75s ease;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      margin: 0 0 17px;
+      color: #e2d3ff;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      width: clamp(24px, 7vw, 68px);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(240, 212, 255, .62));
+      content: "";
+    }
+
+    .eyebrow::after { transform: rotate(180deg); }
+
+    .intro h1 {
+      margin: 0;
+      color: #fff9ff;
+      font-family: var(--cute-font);
+      font-size: clamp(18px, 3vw, 25px);
+      font-weight: 400;
+      letter-spacing: .14em;
+      text-shadow: 0 2px 20px rgba(194, 172, 255, .4);
+    }
+
+    .hint {
+      position: absolute;
+      bottom: clamp(35px, 8vh, 76px);
+      margin: 0;
+      color: rgba(240, 228, 255, .78);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: .12em;
+      text-shadow: 0 0 18px rgba(179, 146, 255, .55);
+      animation: hint-glow 2.8s ease-in-out infinite;
+      transition: opacity .5s ease, transform .5s ease;
+    }
+
+    .hint::before {
+      display: inline-block;
+      width: 5px;
+      height: 5px;
+      margin: 0 11px 2px 0;
+      border-radius: 50%;
+      background: #e8c9ff;
+      box-shadow: 0 0 11px #d4a9ff;
+      content: "";
+    }
+
+    .celebration {
+      display: grid;
+      justify-items: center;
+      text-align: center;
+      position: relative;
+      max-height: calc(100svh - 132px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: none;
+      padding: 10px 4px 14px;
+      opacity: 0;
+      transform: translateY(24px) scale(.96);
+      transition: opacity .9s ease .18s, transform .9s cubic-bezier(.2, .8, .2, 1) .18s;
+      pointer-events: none;
+    }
+
+    .celebration::-webkit-scrollbar { display: none; }
+
+    .wish-panel {
+      width: min(88vw, 570px);
+      max-height: 0;
+      margin-top: 0;
+      padding: 0 22px;
+      overflow: hidden;
+      border: 1px solid transparent;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(28, 23, 58, .63), rgba(22, 27, 61, .47));
+      box-shadow: 0 0 0 transparent;
+      opacity: 0;
+      transform: translateY(12px);
+      transition:
+        max-height .7s ease,
+        margin .7s ease,
+        padding .7s ease,
+        opacity .65s ease,
+        transform .65s ease,
+        border-color .65s ease,
+        box-shadow .65s ease;
+    }
+
+    .wish-panel.is-visible {
+      max-height: min(58vh, 420px);
+      margin-top: 16px;
+      padding: 14px 22px 16px;
+      border-color: rgba(237, 211, 255, .25);
+      box-shadow: 0 0 30px rgba(166, 129, 255, .13), inset 0 0 24px rgba(235, 205, 255, .045);
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .wish-panel::before {
+      display: block;
+      width: 42px;
+      height: 1px;
+      margin: 0 auto 10px;
+      background: linear-gradient(90deg, transparent, rgba(255, 224, 179, .78), transparent);
+      content: "";
+    }
+
+    .wish-label {
+      margin: 0 0 8px;
+      color: #e4caff;
+      font-size: 9px;
+      letter-spacing: .3em;
+    }
+
+    .wish-text {
+      margin: 0;
+      color: rgba(255, 246, 238, .91);
+      font-family: var(--cute-font);
+      font-size: clamp(13px, 2.5vw, 15px);
+      font-weight: 400;
+      line-height: 1.9;
+      letter-spacing: .04em;
+      overflow-wrap: anywhere;
+      text-wrap: pretty;
+    }
+
+    .celebration::before {
+      position: absolute;
+      z-index: -1;
+      top: 46%;
+      left: 50%;
+      width: min(86vw, 470px);
+      aspect-ratio: 1;
+      border: 0;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, rgba(235, 193, 255, .085), rgba(125, 106, 207, .03) 45%, transparent 72%);
+      transform: translate(-50%, -50%);
+      content: "";
+    }
+
+    .birthday-title {
+      margin: 0 0 9px;
+      color: #fff3d4;
+      font-family: var(--cute-font);
+      font-size: clamp(37px, 8.6vw, 72px);
+      font-weight: 400;
+      letter-spacing: .12em;
+      text-shadow: 0 0 15px rgba(255, 236, 195, .46), 0 0 36px rgba(255, 199, 144, .48), 0 0 80px rgba(201, 140, 255, .3);
+      animation: title-glow 3.5s ease-in-out infinite alternate, title-pop .9s cubic-bezier(.2, .8, .2, 1) both;
+    }
+
+    .birthday-title::before,
+    .birthday-title::after {
+      display: inline-block;
+      margin: 0 clamp(7px, 2vw, 18px);
+      color: #f7d8a3;
+      font-family: sans-serif;
+      font-size: .29em;
+      vertical-align: middle;
+      text-shadow: 0 0 14px rgba(255, 217, 152, .9);
+      content: "✦";
+    }
+
+    .subtitle {
+      margin: 0 0 28px;
+      color: rgba(248, 233, 255, .88);
+      font-size: clamp(12px, 2.7vw, 15px);
+      font-weight: 400;
+      letter-spacing: .14em;
+      text-shadow: 0 0 18px rgba(209, 171, 255, .4);
+    }
+
+    .cake {
+      --cake-scale: 1;
+      position: relative;
+      width: clamp(190px, 48vw, 268px);
+      height: clamp(175px, 43vw, 226px);
+      margin-top: 1px;
+      filter: drop-shadow(0 18px 22px rgba(7, 6, 24, .48));
+      transform: scale(var(--cake-scale));
+      transform-origin: center bottom;
+      animation: cake-float 4s ease-in-out infinite;
+    }
+
+    .cake-art {
+      display: block;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .cake-flame {
+      transform-box: fill-box;
+      transform-origin: 50% 90%;
+      animation: flame-flicker .78s ease-in-out infinite alternate;
+    }
+
+    .cake-glow { animation: flame-halo 1.6s ease-in-out infinite alternate; }
+
+    .cake-twinkle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: cake-sparkle 2.6s ease-in-out infinite;
+    }
+
+    .cake-twinkle:nth-of-type(2n) { animation-delay: .9s; }
+    .cake-twinkle:nth-of-type(3n) { animation-delay: 1.6s; }
+
+    .universe.is-celebrating .subtitle { animation: cute-rise .8s ease .3s both; }
+    .universe.is-celebrating .message { animation: cute-rise .8s ease .5s both; }
+
+    .wish-text .wish-char {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(5px);
+      filter: blur(2px);
+      animation: wish-char-in .5s ease forwards;
+      animation-delay: calc(var(--i) * 26ms);
+    }
+
+    .message {
+      margin: 18px 0 0;
+      color: rgba(255, 241, 220, .94);
+      font-family: var(--cute-font);
+      font-size: clamp(14px, 3vw, 17px);
+      font-weight: 400;
+      letter-spacing: .1em;
+      text-shadow: 0 0 16px rgba(255, 211, 170, .3);
+    }
+
+    .universe.is-celebrating { cursor: pointer; }
+    .universe.is-celebrating .intro { opacity: 0; transform: translateY(-12px); pointer-events: none; }
+    .universe.is-celebrating .hint { color: rgba(242, 222, 255, .86); }
+    .universe.is-celebrating .celebration { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; touch-action: pan-y; }
+    .universe.is-celebrating .nebula { opacity: .2; }
+
+    @keyframes nebula-drift { to { transform: rotate(360deg) scale(1.03); } }
+    @keyframes cake-float { 50% { transform: scale(var(--cake-scale)) translateY(-7px); } }
+    @keyframes sparkle { 50% { opacity: .38; transform: scale(.65); } }
+    @keyframes title-glow { to { text-shadow: 0 0 22px rgba(255, 236, 195, .68), 0 0 50px rgba(255, 199, 144, .62), 0 0 95px rgba(201, 140, 255, .42); } }
+    @keyframes flame-flicker {
+      from { transform: rotate(-3deg) scale(.95, .97); }
+      to { transform: rotate(3deg) scale(1.04, 1.07); }
+    }
+    @keyframes flame-halo { to { opacity: .68; } }
+    @keyframes cake-sparkle {
+      0%, 100% { opacity: .25; transform: scale(.7); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes title-pop {
+      from { opacity: 0; transform: translateY(14px) scale(.9); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes cute-rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes wish-char-in {
+      to { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+    @keyframes hint-glow { 50% { opacity: .52; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    @media (max-height: 700px) {
+      .intro { top: 24px; }
+      .hint { bottom: 23px; }
+      .cake { width: 180px; height: 155px; }
+      .subtitle { margin-bottom: 14px; }
+      .message { margin-top: 8px; }
+      .wish-panel.is-visible { margin-top: 8px; padding-top: 9px; padding-bottom: 10px; }
+      .wish-text { font-size: 12px; line-height: 1.7; }
+    }
+
+    @media (max-height: 760px) {
+      .universe.has-wish .celebration { padding-top: 4px; padding-bottom: 6px; }
+      .universe.has-wish .birthday-title { font-size: clamp(28px, 6vw, 46px); margin-bottom: 4px; }
+      .universe.has-wish .subtitle { margin-bottom: 8px; }
+      .universe.has-wish .cake { --cake-scale: .62; margin-top: -59px; }
+      .universe.has-wish .message { margin-top: 4px; }
+      .universe.has-wish .wish-panel.is-visible { margin-top: 8px; padding: 8px 16px 10px; }
+      .universe.has-wish .wish-label { margin-bottom: 4px; }
+      .universe.has-wish .wish-text { font-size: 12px; line-height: 1.65; }
+    }
+  </style>
+</head>
+<body>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="开启背景音乐" aria-pressed="false" title="开启 / 关闭背景音乐">
+    <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18V5l11-2v13"></path>
+      <circle cx="6" cy="18" r="3"></circle>
+      <circle cx="17" cy="16" r="3"></circle>
+    </svg>
+    <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18V5l11-2v13"></path>
+      <circle cx="6" cy="18" r="3"></circle>
+      <circle cx="17" cy="16" r="3"></circle>
+      <path d="M3 3l18 18"></path>
+    </svg>
+  </button>
+
+  <main class="universe" id="universe" aria-label="星空生日祝福">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="nebula" aria-hidden="true"></div>
+
+    <header class="intro">
+      <p class="eyebrow">A little starlight just for you</p>
+      <h1>把整片银河揉成一颗糖，全都送给你呀</h1>
+    </header>
+
+    <section class="celebration" aria-hidden="true" id="celebration">
+      <h2 class="birthday-title">生日快乐呀</h2>
+      <p class="subtitle">愿你许的每个小愿望，都有星星悄悄回应 ✦</p>
+      <div class="cake" aria-label="一只点燃蜡烛的双层生日蛋糕" role="img">
+        <svg class="cake-art" viewBox="0 0 260 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="cakeAura"><stop stop-color="#f6d6ff" stop-opacity=".14"/><stop offset=".55" stop-color="#ffd7a8" stop-opacity=".05"/><stop offset="1" stop-color="#f6d6ff" stop-opacity="0"/></radialGradient>
+            <radialGradient id="plateShadow"><stop stop-color="#9f7edf" stop-opacity=".42"/><stop offset="1" stop-color="#9f7edf" stop-opacity="0"/></radialGradient>
+            <linearGradient id="plateGrad" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf9"/><stop offset=".55" stop-color="#efe6f5"/><stop offset="1" stop-color="#c9b6df"/></linearGradient>
+            <linearGradient id="plateEdge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cbb6e2"/><stop offset="1" stop-color="#9f85c4"/></linearGradient>
+            <linearGradient id="plateRim" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f7ecd8" stop-opacity=".3"/><stop offset=".5" stop-color="#fff7e8" stop-opacity=".95"/><stop offset="1" stop-color="#f7ecd8" stop-opacity=".3"/></linearGradient>
+            <linearGradient id="tierLow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c976a3"/><stop offset=".18" stop-color="#efa8c5"/><stop offset=".44" stop-color="#ffd8e1"/><stop offset=".72" stop-color="#f2b0ca"/><stop offset="1" stop-color="#bd6a98"/></linearGradient>
+            <linearGradient id="tierTop" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d387b2"/><stop offset=".2" stop-color="#f8c5d9"/><stop offset=".48" stop-color="#fff2ee"/><stop offset=".76" stop-color="#f5c0d7"/><stop offset="1" stop-color="#c97aa6"/></linearGradient>
+            <linearGradient id="creamGrad" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffcf6"/><stop offset=".62" stop-color="#fff0e2"/><stop offset="1" stop-color="#eedcee"/></linearGradient>
+            <linearGradient id="candleGrad" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#d8bce8"/><stop offset=".35" stop-color="#fff8ea"/><stop offset=".7" stop-color="#ffe8c8"/><stop offset="1" stop-color="#c9a6df"/></linearGradient>
+            <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e8bf7a"/><stop offset=".5" stop-color="#fff0c6"/><stop offset="1" stop-color="#d9a85f"/></linearGradient>
+            <radialGradient id="berryGrad" cx="35%" cy="30%" r="70%"><stop stop-color="#ffc9d5"/><stop offset=".55" stop-color="#e0709c"/><stop offset="1" stop-color="#b64576"/></radialGradient>
+            <radialGradient id="blueberryGrad" cx="35%" cy="30%" r="70%"><stop stop-color="#c8c4ff"/><stop offset=".6" stop-color="#8278d8"/><stop offset="1" stop-color="#5c52ac"/></radialGradient>
+            <radialGradient id="flameGlow"><stop stop-color="#fffbe0" stop-opacity=".95"/><stop offset=".35" stop-color="#ffcf74" stop-opacity=".65"/><stop offset="1" stop-color="#ff9c5a" stop-opacity="0"/></radialGradient>
+            <linearGradient id="flameOuter" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ff9854"/><stop offset=".55" stop-color="#ffd276"/><stop offset="1" stop-color="#fff6c8"/></linearGradient>
+            <linearGradient id="flameMain" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffb45c"/><stop offset=".5" stop-color="#ffe594"/><stop offset="1" stop-color="#fffdf0"/></linearGradient>
+            <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+          </defs>
+
+          <ellipse cx="130" cy="130" rx="112" ry="96" fill="url(#cakeAura)"/>
+          <ellipse cx="130" cy="203" rx="94" ry="11" fill="url(#plateShadow)"/>
+          <path d="M26 190 A104 15 0 0 0 234 190 L234 196 A104 15 0 0 1 26 196 Z" fill="url(#plateEdge)"/>
+          <ellipse cx="130" cy="190" rx="104" ry="15" fill="url(#plateGrad)" stroke="url(#plateRim)" stroke-width="1.2"/>
+          <ellipse cx="130" cy="189" rx="86" ry="11" fill="none" stroke="#fff9ee" stroke-opacity=".5" stroke-width="1"/>
+          <ellipse cx="130" cy="187" rx="78" ry="10" fill="#8b5d9e" opacity=".2"/>
+
+          <path d="M50 132 L50 182 A80 11 0 0 0 210 182 L210 132 Z" fill="url(#tierLow)"/>
+          <path d="M84 136 L84 184 C98 188 112 189 122 189 L122 136 Z" fill="#fff7f0" opacity=".11"/>
+          <path d="M50 164 C82 173 178 173 210 164" fill="none" stroke="url(#goldGrad)" stroke-width="1.3" stroke-opacity=".7"/>
+          <ellipse cx="130" cy="132" rx="80" ry="13" fill="url(#creamGrad)"/>
+          <path d="M50 132 A80 13 0 0 0 210 132" fill="none" stroke="#fff9f2" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M50 182 A80 11 0 0 0 210 182" fill="none" stroke="url(#creamGrad)" stroke-width="4" stroke-linecap="round"/>
+          <g fill="#fff6dc" stroke="#f2cf95" stroke-width=".55">
+            <circle cx="66" cy="158" r="1.8"/><circle cx="88" cy="163" r="1.8"/><circle cx="110" cy="166" r="1.8"/>
+            <circle cx="150" cy="166" r="1.8"/><circle cx="172" cy="163" r="1.8"/><circle cx="194" cy="158" r="1.8"/>
+          </g>
+
+          <path d="M78 92 L78 132 A52 9 0 0 0 182 132 L182 92 Z" fill="url(#tierTop)"/>
+          <path d="M100 95 L100 134 C110 137 120 138 126 138 L126 95 Z" fill="#fff7f0" opacity=".13"/>
+          <path d="M78 92 C82 104 86 110 91 110 C96 110 96 98 102 98 C108 98 108 117 114 117 C120 117 120 100 126 100 C132 100 132 112 138 112 C144 112 144 98 150 98 C156 98 156 114 162 114 C168 114 168 99 174 99 C178 99 180 96 182 92 Z" fill="url(#creamGrad)"/>
+          <ellipse cx="130" cy="92" rx="52" ry="9" fill="url(#creamGrad)"/>
+          <ellipse cx="130" cy="92" rx="44" ry="6.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width=".9"/>
+
+          <g fill="url(#creamGrad)">
+            <circle cx="88" cy="90" r="5"/><circle cx="88" cy="87.5" r="3.3" fill="#fffaf3"/>
+            <circle cx="103" cy="86" r="4.6"/><circle cx="103" cy="83.8" r="3" fill="#fffaf3"/>
+            <circle cx="157" cy="86" r="4.6"/><circle cx="157" cy="83.8" r="3" fill="#fffaf3"/>
+            <circle cx="172" cy="90" r="5"/><circle cx="172" cy="87.5" r="3.3" fill="#fffaf3"/>
+          </g>
+          <g>
+            <circle cx="114" cy="84" r="4.4" fill="url(#berryGrad)"/><circle cx="112.7" cy="82.6" r="1.2" fill="#ffeef2" opacity=".85"/>
+            <circle cx="146" cy="84" r="4.4" fill="url(#blueberryGrad)"/><circle cx="144.7" cy="82.6" r="1.2" fill="#e8e4ff" opacity=".85"/>
+            <path d="M108 78 Q113 73 118 79 Q113 77 108 78Z" fill="url(#goldGrad)"/>
+            <path d="M142 79 Q147 73 152 78 Q147 77 142 79Z" fill="url(#goldGrad)"/>
+          </g>
+
+          <ellipse cx="130" cy="91" rx="9" ry="3" fill="url(#goldGrad)"/>
+          <rect x="125" y="44" width="10" height="46" rx="4" fill="url(#candleGrad)" stroke="#f3dfc7" stroke-width=".6"/>
+          <path d="M125 52 L135 46 M125 64 L135 58 M125 76 L135 70 M125 86 L135 80" stroke="#d9b6ee" stroke-width="2.2" stroke-opacity=".6"/>
+          <rect x="124" y="85" width="12" height="4.5" rx="2" fill="url(#goldGrad)"/>
+          <path d="M130 44 L130 39" stroke="#5c4a58" stroke-width="1.2" stroke-linecap="round"/>
+
+          <g class="cake-flame">
+            <circle class="cake-glow" cx="130" cy="28" r="23" fill="url(#flameGlow)"/>
+            <path d="M130 14 C136 22 138 29 134 35 C132 38 128 38 126 35 C122 29 124 22 130 14Z" fill="url(#flameOuter)" filter="url(#softGlow)" opacity=".65"/>
+            <path d="M130 17 C135 23 136 29 133 34 C131.5 36.5 128.5 36.5 127 34 C124 29 125 23 130 17Z" fill="url(#flameMain)"/>
+            <path d="M130 25 C132 28 132.5 31 131 33 C130.3 34 129.7 34 129 33 C127.5 31 128 28 130 25Z" fill="#fffbe6"/>
+          </g>
+
+          <path d="M26 190 A104 15 0 0 0 234 190" fill="none" stroke="url(#plateRim)" stroke-width="2"/>
+          <path d="M48 192 A82 11 0 0 0 212 192" fill="none" stroke="#fff9ee" stroke-opacity=".6" stroke-width=".85"/>
+
+          <g fill="#fff2c8">
+            <path class="cake-twinkle" d="M40 54 L42 60 L48 62 L42 64 L40 70 L38 64 L32 62 L38 60Z"/>
+            <path class="cake-twinkle" d="M220 48 L222 53 L227 55 L222 57 L220 62 L218 57 L213 55 L218 53Z"/>
+            <path class="cake-twinkle" d="M28 118 L30 123 L35 125 L30 127 L28 132 L26 127 L21 125 L26 123Z"/>
+            <path class="cake-twinkle" d="M232 120 L234 125 L239 127 L234 129 L232 134 L230 129 L225 127 L230 125Z"/>
+            <path class="cake-twinkle" d="M188 20 L190 25 L195 27 L190 29 L188 34 L186 29 L181 27 L186 25Z"/>
+            <path class="cake-twinkle" d="M68 22 L70 27 L75 29 L70 31 L68 36 L66 31 L61 29 L66 27Z"/>
+          </g>
+        </svg>
+      </div>
+      <p class="message">新的一岁，也要可可爱爱、闪闪发光呀 ✦</p>
+      <div class="wish-panel" id="wish-panel" aria-live="polite" aria-atomic="true">
+        <p class="wish-label" id="wish-label"></p>
+        <p class="wish-text" id="wish-text"></p>
+      </div>
+    </section>
+
+    <p class="hint" id="hint">轻轻点一下，拆开今晚的第一颗星星 ✦</p>
+  </main>
+
+  <script>
+    (() => {
+      const canvas = document.querySelector("#stars");
+      const ctx = canvas.getContext("2d");
+      const scene = document.querySelector("#universe");
+      const celebration = document.querySelector("#celebration");
+      const hint = document.querySelector("#hint");
+      const wishPanel = document.querySelector("#wish-panel");
+      const wishLabel = document.querySelector("#wish-label");
+      const wishText = document.querySelector("#wish-text");
+      const musicToggle = document.querySelector("#music-toggle");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const wishes = [
+        "愿你往后的每一天，都像刚出炉的小蛋糕一样软乎乎、甜丝丝。想吃的甜点都能吃到，想见的人正好也在；抬头有星星眨眨眼，低头有好运蹭蹭蹭地靠近，日子被温柔地装进小小的糖罐里～",
+        "愿时间对你轻轻柔柔，不催你长大，也不让你着急。累了就窝进软绵绵的云朵里歇一会儿，开心时尽管笑得亮晶晶；就算偶尔下起小雨，也记得你本身就是一颗会自己发光的小星星呀。",
+        "愿你身边总围着喜欢的人，聊天有说不完的碎碎念，难过时一回头就有暖暖的抱抱。想做的事慢慢来，想去的地方终会抵达，连路过的晚风都会偷偷帮你，把小愿望吹成真的 ✦",
+        "新的一岁，不必急着变成谁期待的大人，就自在地做可可爱爱的自己吧！愿口袋里常有糖，眼里常有光，心里常有小欢喜；纵然星河这么大，也总有一颗小星星，专门为你亮着 ✦"
+      ];
+      let width = 0;
+      let height = 0;
+      let stars = [];
+      let galaxyStars = [];
+      let miniGalaxies = [];
+      let distantGalaxies = [];
+      let shootingStars = [];
+      let sparks = [];
+      let rings = [];
+      let frame = 0;
+      let wishIndex = -1;
+      let opened = false;
+      let autoFireworkAt = 0;
+      let lowPower = false;
+      const startTime = performance.now();
+      let reveal = reducedMotion ? 1 : 0;
+
+      const music = (() => {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        let audio = null;
+        let master = null;
+        let timer = null;
+        let step = 0;
+        let nextTime = 0;
+        let enabled = true;
+
+        const stepDuration = .42;
+        const melody = [
+          523.25, 659.25, 783.99, 1046.5, 987.77, 783.99, 659.25, null,
+          587.33, 698.46, 880.00, 1174.66, 1046.5, 880.00, 698.46, null,
+          523.25, 659.25, 783.99, 1046.5, 1174.66, 1046.5, 783.99, 659.25,
+          587.33, 659.25, 783.99, 659.25, 587.33, 523.25, 523.25, null
+        ];
+        const chords = [
+          [261.63, 329.63, 392.00],
+          [293.66, 349.23, 440.00],
+          [261.63, 329.63, 392.00],
+          [220.00, 261.63, 329.63]
+        ];
+
+        function bell(freq, time, volume, duration) {
+          const osc = audio.createOscillator();
+          const overtone = audio.createOscillator();
+          const gain = audio.createGain();
+          const overtoneGain = audio.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, time);
+          overtone.type = "triangle";
+          overtone.frequency.setValueAtTime(freq * 2, time);
+          gain.gain.setValueAtTime(.0001, time);
+          gain.gain.exponentialRampToValueAtTime(volume, time + .012);
+          gain.gain.exponentialRampToValueAtTime(.0001, time + duration);
+          overtoneGain.gain.setValueAtTime(.0001, time);
+          overtoneGain.gain.exponentialRampToValueAtTime(volume * .22, time + .008);
+          overtoneGain.gain.exponentialRampToValueAtTime(.0001, time + duration * .55);
+          osc.connect(gain).connect(master);
+          overtone.connect(overtoneGain).connect(master);
+          osc.start(time);
+          overtone.start(time);
+          osc.stop(time + duration + .04);
+          overtone.stop(time + duration + .04);
+        }
+
+        function pad(freq, time, duration) {
+          const osc = audio.createOscillator();
+          const gain = audio.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, time);
+          gain.gain.setValueAtTime(.0001, time);
+          gain.gain.linearRampToValueAtTime(.028, time + .35);
+          gain.gain.exponentialRampToValueAtTime(.0001, time + duration);
+          osc.connect(gain).connect(master);
+          osc.start(time);
+          osc.stop(time + duration + .05);
+        }
+
+        function schedule() {
+          if (!audio) return;
+          while (nextTime < audio.currentTime + .35) {
+            const note = melody[step % melody.length];
+            if (note) bell(note, nextTime, .11, 1.4);
+            if (step % 8 === 0) {
+              const chord = chords[Math.floor(step / 8) % chords.length];
+              chord.forEach(freq => pad(freq, nextTime, stepDuration * 8));
+            }
+            nextTime += stepDuration;
+            step += 1;
+          }
+        }
+
+        function updateButton() {
+          const on = enabled && Boolean(timer);
+          musicToggle.classList.toggle("is-muted", !enabled);
+          musicToggle.classList.toggle("is-playing", on);
+          musicToggle.setAttribute("aria-pressed", String(enabled));
+          musicToggle.setAttribute("aria-label", enabled ? "关闭背景音乐" : "开启背景音乐");
+        }
+
+        function start() {
+          if (!AudioCtx) return false;
+          try {
+            if (!audio) {
+              audio = new AudioCtx();
+              master = audio.createGain();
+              master.gain.value = .0001;
+              const delay = audio.createDelay(.8);
+              delay.delayTime.value = .34;
+              const feedback = audio.createGain();
+              feedback.gain.value = .26;
+              const wet = audio.createGain();
+              wet.gain.value = .32;
+              master.connect(audio.destination);
+              master.connect(delay);
+              delay.connect(feedback).connect(delay);
+              delay.connect(wet).connect(audio.destination);
+            }
+            if (audio.state === "suspended") {
+              const resume = audio.resume();
+              if (resume && typeof resume.catch === "function") resume.catch(() => {});
+            }
+            master.gain.cancelScheduledValues(audio.currentTime);
+            master.gain.setTargetAtTime(.55, audio.currentTime, .35);
+            nextTime = audio.currentTime + .08;
+            if (!timer) {
+              schedule();
+              timer = window.setInterval(schedule, 120);
+            }
+            updateButton();
+            return true;
+          } catch (error) {
+            enabled = false;
+            updateButton();
+            return false;
+          }
+        }
+
+        function stop() {
+          if (timer) {
+            window.clearInterval(timer);
+            timer = null;
+          }
+          if (audio && master) {
+            master.gain.cancelScheduledValues(audio.currentTime);
+            master.gain.setTargetAtTime(.0001, audio.currentTime, .12);
+          }
+          updateButton();
+        }
+
+        function toggle() {
+          enabled = !enabled;
+          if (enabled) {
+            if (!start()) enabled = false;
+          } else {
+            stop();
+          }
+          updateButton();
+        }
+
+        function autoStart() {
+          if (enabled && !timer) {
+            try { start(); } catch (error) { enabled = false; }
+          }
+        }
+
+        return { toggle, autoStart, updateButton };
+      })();
+
+      function bell() {
+        return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5;
+      }
+
+      function buildGalaxy() {
+        const count = lowPower
+          ? Math.min(9000, Math.max(6000, Math.floor(width * height / 90)))
+          : Math.min(22000, Math.max(9000, Math.floor(width * height / 65)));
+        galaxyStars = Array.from({ length: count }, () => {
+          const roll = Math.random();
+          const kind = roll < .86 ? "main" : roll < .95 ? "spur" : "halo";
+          const arm = Math.floor(Math.random() * 2);
+          const t = Math.pow(Math.random(), .6);
+          const baseAngle = arm * Math.PI + (kind === "spur" ? Math.PI * .5 : 0);
+          const jitter = bell() * (kind === "main" ? .12 + t * .22 : .18 + t * .3);
+          const theta = baseAngle + t * 1.35 * Math.PI * 2 + jitter;
+          const thickness = bell() * (kind === "main" ? 6 + t * 26 : 10 + t * 34);
+          const isBright = Math.random() > .94 && kind !== "halo";
+          const hueRoll = Math.random();
+          const hue = Math.round(hueRoll < .24 ? 32 + Math.random() * 20
+            : hueRoll < .78 ? 202 + Math.random() * 56
+            : 285 + Math.random() * 48);
+          const lightness = Math.round(isBright ? 84 + Math.random() * 12 : 68 + Math.random() * 24);
+          const fade = (kind === "halo" ? .32 : kind === "spur" ? .55 : 1) * (1 - t * .25);
+          return {
+            t,
+            theta,
+            thickness,
+            size: isBright ? Math.random() * .9 + 1 : Math.random() * .65 + .25,
+            alpha: (isBright ? Math.random() * .38 + .55 : Math.random() * .48 + .24) * fade,
+            color: `hsl(${hue}, 88%, ${lightness}%)`,
+            hue,
+            phase: Math.random() * Math.PI * 2,
+            pulse: Math.random() * .035 + .008
+          };
+        });
+      }
+
+      function buildMiniGalaxies() {
+        const count = lowPower ? 5 : 9;
+        const minDim = Math.min(width, height);
+        const palette = [224, 276, 326, 38, 206, 288, 48, 248, 342];
+        miniGalaxies = Array.from({ length: count }, (_, i) => {
+          const angle = (i / count) * Math.PI * 2 + (Math.random() - .5) * .6;
+          const hue = palette[i % palette.length];
+          const radius = Math.max(46, Math.min(132, minDim * (.09 + Math.random() * .08)));
+          const tilt = .35 + Math.random() * .42;
+          const starCount = lowPower ? 28 : 60;
+          return {
+            x: width * .5 + Math.cos(angle) * width * (.3 + Math.random() * .17),
+            y: height * .5 + Math.sin(angle) * height * (.28 + Math.random() * .17),
+            radius,
+            tilt,
+            rot: Math.random() * Math.PI * 2,
+            dir: Math.random() > .5 ? 1 : -1,
+            hue,
+            localStars: Array.from({ length: starCount }, () => {
+              const r = Math.pow(Math.random(), .62);
+              const arm = Math.floor(Math.random() * 2) * Math.PI;
+              const a = arm + r * 4.2 + (Math.random() - .5) * (.55 + r * .4);
+              return {
+                x: Math.cos(a) * r * radius,
+                y: Math.sin(a) * r * radius * tilt + (Math.random() - .5) * radius * .12,
+                size: Math.random() * 1.1 + .25,
+                alpha: (Math.random() * .5 + .25) * (1 - r * .4),
+                phase: Math.random() * Math.PI * 2,
+                hue: hue + (Math.random() - .5) * 28
+              };
+            })
+          };
+        });
+      }
+
+      function buildDistantGalaxies() {
+        const count = lowPower ? 8 : 14;
+        const hues = [220, 270, 320, 40, 200];
+        distantGalaxies = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          radius: 18 + Math.random() * 44,
+          tilt: .3 + Math.random() * .5,
+          rot: Math.random() * Math.PI * 2,
+          hue: hues[Math.floor(Math.random() * hues.length)],
+          alpha: .05 + Math.random() * .05
+        }));
+      }
+
+      function resize() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        lowPower = window.matchMedia("(pointer: coarse)").matches || Math.min(width, height) < 620;
+        const ratio = Math.min(window.devicePixelRatio || 1, lowPower ? 1.5 : 2);
+        canvas.width = Math.round(width * ratio);
+        canvas.height = Math.round(height * ratio);
+        ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+        const count = lowPower
+          ? Math.min(420, Math.floor(width * height / 2800))
+          : Math.min(900, Math.floor(width * height / 1400));
+        stars = Array.from({ length: count }, () => {
+          const bright = Math.random() > .93;
+          const hue = Math.random() < .18
+            ? 38 + Math.random() * 22
+            : Math.random() < .55 ? 205 + Math.random() * 40 : 0;
+          return {
+            x: Math.random() * width,
+            y: Math.random() * height,
+            radius: bright ? Math.random() * 1 + .8 : Math.random() * .95 + .22,
+            phase: Math.random() * Math.PI * 2,
+            speed: Math.random() * .025 + .006,
+            hue,
+            alpha: bright ? Math.random() * .35 + .55 : Math.random() * .45 + .2
+          };
+        });
+        buildGalaxy();
+        buildMiniGalaxies();
+        buildDistantGalaxies();
+        buildBackground();
+        buildArmGlow();
+      }
+
+      let bgCanvas = null;
+
+      function buildBackground() {
+        const ratio = Math.min(window.devicePixelRatio || 1, lowPower ? 1.5 : 2);
+        bgCanvas = document.createElement("canvas");
+        bgCanvas.width = Math.round(width * ratio);
+        bgCanvas.height = Math.round(height * ratio);
+        const c = bgCanvas.getContext("2d");
+        c.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+        const washes = [
+          { x: .18, y: .2, r: .56, color: "rgba(102, 76, 195, .075)" },
+          { x: .82, y: .78, r: .52, color: "rgba(238, 120, 177, .055)" },
+          { x: .5, y: .53, r: .64, color: "rgba(86, 120, 220, .045)" }
+        ];
+        const span = Math.max(width, height);
+        for (const wash of washes) {
+          const r = span * wash.r;
+          const g = c.createRadialGradient(width * wash.x, height * wash.y, 0, width * wash.x, height * wash.y, r);
+          g.addColorStop(0, wash.color);
+          g.addColorStop(1, "rgba(24, 30, 75, 0)");
+          c.fillStyle = g;
+          c.fillRect(0, 0, width, height);
+        }
+        for (const g of distantGalaxies) {
+          c.save();
+          c.translate(g.x, g.y);
+          c.rotate(g.rot);
+          c.scale(1, g.tilt);
+          const grad = c.createRadialGradient(0, 0, 0, 0, 0, g.radius);
+          grad.addColorStop(0, `hsla(${g.hue}, 78%, 78%, ${g.alpha})`);
+          grad.addColorStop(.5, `hsla(${g.hue}, 78%, 70%, ${g.alpha * .35})`);
+          grad.addColorStop(1, `hsla(${g.hue}, 78%, 64%, 0)`);
+          c.fillStyle = grad;
+          c.beginPath();
+          c.arc(0, 0, g.radius, 0, Math.PI * 2);
+          c.fill();
+          c.restore();
+        }
+        for (const g of miniGalaxies) {
+          c.save();
+          c.translate(g.x, g.y);
+          c.rotate(g.rot);
+          const halo = c.createRadialGradient(0, 0, 0, 0, 0, g.radius * 1.4);
+          halo.addColorStop(0, `hsla(${g.hue}, 82%, 72%, .15)`);
+          halo.addColorStop(.45, `hsla(${g.hue}, 82%, 66%, .045)`);
+          halo.addColorStop(1, `hsla(${g.hue}, 82%, 60%, 0)`);
+          c.scale(1, g.tilt);
+          c.fillStyle = halo;
+          c.beginPath();
+          c.arc(0, 0, g.radius * 1.4, 0, Math.PI * 2);
+          c.fill();
+          const core = c.createRadialGradient(0, 0, 0, 0, 0, g.radius * .22);
+          core.addColorStop(0, `hsla(${g.hue}, 80%, 88%, .42)`);
+          core.addColorStop(1, `hsla(${g.hue}, 80%, 80%, 0)`);
+          c.fillStyle = core;
+          c.beginPath();
+          c.arc(0, 0, g.radius * .22, 0, Math.PI * 2);
+          c.fill();
+          c.restore();
+        }
+
+      }
+
+      let armCanvas = null;
+      let armSize = 0;
+
+      function buildArmGlow() {
+        const radiusX = Math.min(width * .56, 780);
+        const radiusY = Math.min(height * .34, Math.max(width * .27, height * .19), 310);
+        const aspect = radiusY / radiusX;
+        const glowScale = .5;
+        armSize = radiusX * 2.2;
+        armCanvas = document.createElement("canvas");
+        armCanvas.width = Math.ceil(armSize * glowScale);
+        armCanvas.height = armCanvas.width;
+        const gc = armCanvas.getContext("2d");
+        gc.setTransform(glowScale, 0, 0, glowScale, armSize / 2, armSize / 2);
+        for (let arm = 0; arm < 2; arm += 1) {
+          for (let t = .06; t <= 1; t += .032) {
+            const a = arm * Math.PI + t * 1.35 * Math.PI * 2;
+            const spread = (.04 + t * .98) * radiusX;
+            const x = Math.cos(a) * spread;
+            const y = Math.sin(a) * spread * aspect;
+            const glowR = 18 + t * 34;
+            const dust = gc.createRadialGradient(x, y, 0, x, y, glowR);
+            dust.addColorStop(0, "rgba(147, 170, 255, .045)");
+            dust.addColorStop(.55, "rgba(198, 158, 255, .018)");
+            dust.addColorStop(1, "rgba(120, 120, 220, 0)");
+            gc.fillStyle = dust;
+            gc.beginPath();
+            gc.arc(x, y, glowR, 0, Math.PI * 2);
+            gc.fill();
+          }
+        }
+      }
+
+      function drawMiniGalaxyStars() {
+        for (const g of miniGalaxies) {
+          ctx.save();
+          ctx.translate(g.x, g.y);
+          ctx.rotate(g.rot + (reducedMotion ? 0 : frame * .00035 * g.dir));
+          for (const star of g.localStars) {
+            const twinkle = reducedMotion ? 1 : .75 + Math.sin(frame * .022 + star.phase) * .25;
+            ctx.fillStyle = `hsla(${star.hue}, 85%, 84%, ${star.alpha * twinkle})`;
+            ctx.beginPath();
+            ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+      }
+
+      function drawGalaxy() {
+        const cx = width * .5;
+        const cy = height * .53;
+        const radiusX = Math.min(width * .56, 780);
+        const radiusY = Math.min(height * .34, Math.max(width * .27, height * .19), 310);
+        const rotation = reducedMotion ? -.08 : frame * .0012 - .08;
+
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(rotation);
+
+        const eased = reducedMotion ? 1 : 1 - Math.pow(1 - reveal, 2.4);
+        ctx.globalAlpha = reducedMotion ? 1 : Math.min(1, eased * 1.5);
+        ctx.drawImage(armCanvas, -armSize / 2, -armSize / 2, armSize, armSize);
+        ctx.globalAlpha = reducedMotion ? 1 : Math.min(1, eased * 1.5);
+        const haze = ctx.createRadialGradient(0, 0, 0, 0, 0, radiusX);
+        haze.addColorStop(0, "rgba(255, 242, 211, .22)");
+        haze.addColorStop(.08, "rgba(188, 194, 255, .14)");
+        haze.addColorStop(.3, "rgba(110, 136, 224, .08)");
+        haze.addColorStop(.58, "rgba(86, 90, 180, .03)");
+        haze.addColorStop(.82, "rgba(60, 66, 140, .008)");
+        haze.addColorStop(1, "rgba(24, 30, 75, 0)");
+        ctx.scale(1, radiusY / radiusX);
+        ctx.beginPath();
+        ctx.arc(0, 0, radiusX, 0, Math.PI * 2);
+        ctx.fillStyle = haze;
+        ctx.fill();
+        ctx.scale(1, radiusX / radiusY);
+        ctx.globalAlpha = 1;
+
+        const elapsed = frame;
+        for (const star of galaxyStars) {
+          if (star.t > eased + .06) continue;
+          const appear = reducedMotion ? 1 : Math.min(1, Math.max(0, (eased - star.t + .06) / .12));
+          const angle = star.theta + rotation;
+          const spread = (.04 + star.t * .98) * radiusX;
+          const x = Math.cos(angle) * spread;
+          const y = Math.sin(angle) * spread * (radiusY / radiusX) + star.thickness;
+          const twinkle = reducedMotion ? 1 : .72 + Math.sin(elapsed * star.pulse + star.phase) * .28;
+          const alpha = star.alpha * twinkle * appear;
+          if (alpha < .015) continue;
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = star.color;
+          if (!lowPower && star.size > 1.35) {
+            ctx.shadowColor = star.hue < 70 ? "rgba(255, 209, 137, .8)" : "rgba(157, 192, 255, .85)";
+            ctx.shadowBlur = star.size * 6;
+          }
+          if (star.size < .8) {
+            ctx.fillRect(x, y, star.size, star.size);
+          } else {
+            ctx.beginPath();
+            ctx.arc(x, y, star.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.shadowBlur = 0;
+        }
+        ctx.globalAlpha = 1;
+
+        const coreGrow = reducedMotion ? 1 : .45 + .55 * Math.min(1, reveal * 2.6);
+        const coreRadius = Math.max(34, radiusY * .38) * coreGrow;
+        ctx.globalAlpha = reducedMotion ? 1 : .7 + .3 * Math.min(1, reveal * 3);
+        const core = ctx.createRadialGradient(0, 0, 0, 0, 0, coreRadius);
+        core.addColorStop(0, "rgba(255, 252, 238, .98)");
+        core.addColorStop(.12, "rgba(255, 234, 194, .68)");
+        core.addColorStop(.36, "rgba(232, 209, 255, .24)");
+        core.addColorStop(1, "rgba(173, 180, 255, 0)");
+        ctx.beginPath();
+        ctx.fillStyle = core;
+        ctx.arc(0, 0, coreRadius, 0, Math.PI * 2);
+        ctx.fill();
+
+        const flare = ctx.createLinearGradient(-coreRadius * 1.2, 0, coreRadius * 1.2, 0);
+        flare.addColorStop(0, "rgba(255, 240, 211, 0)");
+        flare.addColorStop(.5, "rgba(255, 245, 220, .42)");
+        flare.addColorStop(1, "rgba(255, 240, 211, 0)");
+        ctx.fillStyle = flare;
+        ctx.fillRect(-coreRadius * 1.2, -.55, coreRadius * 2.4, 1.1);
+        const flareV = ctx.createLinearGradient(0, -coreRadius, 0, coreRadius);
+        flareV.addColorStop(0, "rgba(255, 240, 211, 0)");
+        flareV.addColorStop(.5, "rgba(255, 245, 220, .3)");
+        flareV.addColorStop(1, "rgba(255, 240, 211, 0)");
+        ctx.fillStyle = flareV;
+        ctx.fillRect(-.55, -coreRadius, 1.1, coreRadius * 2);
+        ctx.globalAlpha = 1;
+
+        ctx.restore();
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        frame += 1;
+        reveal = reducedMotion ? 1 : Math.min(1, (performance.now() - startTime) / 3400);
+        ctx.globalAlpha = reducedMotion ? 1 : Math.min(1, reveal * 1.6);
+        ctx.drawImage(bgCanvas, 0, 0, width, height);
+        drawMiniGalaxyStars();
+        for (const star of stars) {
+          const pulse = reducedMotion ? .72 : .5 + (Math.sin(frame * star.speed + star.phase) + 1) * .25;
+          const alpha = star.alpha * pulse;
+          ctx.beginPath();
+          ctx.fillStyle = star.hue
+            ? `hsla(${star.hue}, 76%, 84%, ${alpha})`
+            : `rgba(255, 248, 239, ${alpha})`;
+          if (!lowPower && star.radius > 1.1) {
+            ctx.shadowColor = star.hue ? "rgba(180, 202, 255, .7)" : "rgba(255, 236, 202, .7)";
+            ctx.shadowBlur = 6;
+          }
+          ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+        ctx.globalAlpha = 1;
+        drawGalaxy();
+        if (!reducedMotion && Math.random() < .006 && shootingStars.length < 2) {
+          shootingStars.push({
+            x: Math.random() * width * .8,
+            y: Math.random() * height * .48,
+            length: Math.random() * 75 + 45,
+            speed: Math.random() * 5 + 6,
+            opacity: 1
+          });
+        }
+        shootingStars = shootingStars.filter(star => star.opacity > 0);
+        for (const star of shootingStars) {
+          const trail = ctx.createLinearGradient(star.x, star.y, star.x - star.length, star.y + star.length * .42);
+          trail.addColorStop(0, `rgba(255,255,255,${star.opacity})`);
+          trail.addColorStop(1, "rgba(190,174,255,0)");
+          ctx.beginPath();
+          ctx.strokeStyle = trail;
+          ctx.lineWidth = 1.4;
+          ctx.moveTo(star.x, star.y);
+          ctx.lineTo(star.x - star.length, star.y + star.length * .42);
+          ctx.stroke();
+          star.x += star.speed;
+          star.y -= star.speed * .42;
+          star.opacity -= .012;
+        }
+        if (opened && !reducedMotion && frame > autoFireworkAt) {
+          burst(width * (.2 + Math.random() * .6), height * (.16 + Math.random() * .34), .65);
+          autoFireworkAt = frame + 150 + Math.floor(Math.random() * 120);
+        }
+        rings = rings.filter(ring => ring.alpha > 0);
+        for (const ring of rings) {
+          ctx.globalAlpha = Math.max(0, ring.alpha);
+          ctx.beginPath();
+          ctx.strokeStyle = ring.color;
+          ctx.lineWidth = 1.6;
+          ctx.arc(ring.x, ring.y, ring.radius, 0, Math.PI * 2);
+          ctx.stroke();
+          if (!reducedMotion) {
+            ring.radius += ring.speed;
+            ring.alpha -= .025;
+          }
+        }
+        ctx.globalAlpha = 1;
+        sparks = sparks.filter(spark => spark.life > 0);
+        for (const spark of sparks) {
+          const flicker = reducedMotion ? 1 : .72 + Math.sin(frame * .35 + spark.twinkle) * .28;
+          ctx.globalAlpha = Math.max(0, spark.life) * flicker;
+          ctx.fillStyle = spark.color;
+          if (!lowPower && spark.size > 1.9) {
+            ctx.shadowColor = spark.color;
+            ctx.shadowBlur = 9;
+          }
+          ctx.beginPath();
+          ctx.arc(spark.x, spark.y, spark.size, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.shadowBlur = 0;
+          ctx.globalAlpha = Math.max(0, spark.life * .34);
+          ctx.beginPath();
+          ctx.strokeStyle = spark.color;
+          ctx.lineWidth = spark.size * .75;
+          ctx.moveTo(spark.x, spark.y);
+          ctx.lineTo(spark.x - spark.vx * spark.trail, spark.y - spark.vy * spark.trail);
+          ctx.stroke();
+          ctx.globalAlpha = 1;
+          if (!reducedMotion) {
+            spark.x += spark.vx;
+            spark.y += spark.vy;
+            spark.vx *= .984;
+            spark.vy = spark.vy * .984 + .028;
+            spark.life -= .014;
+          }
+        }
+        if (!reducedMotion) requestAnimationFrame(draw);
+      }
+
+      function burst(x, y, scale = 1) {
+        if (reducedMotion) return;
+        const colors = ["#fff0c2", "#e7c2ff", "#b8ddff", "#ffb9cf", "#ffe6a8"];
+        const count = Math.round(110 * scale * (lowPower ? .55 : 1));
+        rings.push({
+          x,
+          y,
+          radius: 4,
+          speed: 4.2 * scale,
+          alpha: .62 * scale,
+          color: colors[Math.floor(Math.random() * colors.length)]
+        });
+        if (rings.length > 14) rings.shift();
+        for (let i = 0; i < count; i += 1) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = (Math.random() * 5.4 + 1.1) * scale;
+          sparks.push({
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            life: Math.random() * .5 + .5,
+            size: Math.random() * 2.4 + .7,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            twinkle: Math.random() * Math.PI * 2,
+            trail: Math.random() * 2.4 + 2.2
+          });
+        }
+        const maxSparks = lowPower ? 320 : 720;
+        if (sparks.length > maxSparks) sparks.splice(0, sparks.length - maxSparks);
+      }
+
+      function celebrateBurst(x, y) {
+        burst(x, y, 1);
+        window.setTimeout(() => burst(x + (Math.random() - .5) * 130, y - 34 - Math.random() * 45, .72), 190);
+        window.setTimeout(() => burst(x + (Math.random() - .5) * 160, y - 20 - Math.random() * 60, .58), 430);
+      }
+
+      function advance(x, y) {
+        celebrateBurst(
+          typeof x === "number" ? x : width / 2,
+          typeof y === "number" ? y : height / 2
+        );
+        music.autoStart();
+        if (!opened) {
+          opened = true;
+          scene.classList.add("is-celebrating");
+          celebration.setAttribute("aria-hidden", "false");
+          hint.textContent = "再点一下星星，拆开第一封写给你的悄悄话 ✦";
+          return;
+        }
+        wishIndex = (wishIndex + 1) % wishes.length;
+        wishLabel.textContent = `✦ 星河悄悄话　${String(wishIndex + 1).padStart(2, "0")} / 0${wishes.length} ✦`;
+        const letter = wishes[wishIndex];
+        wishText.setAttribute("aria-label", letter);
+        if (reducedMotion) {
+          wishText.textContent = letter;
+        } else {
+          wishText.textContent = "";
+          const frag = document.createDocumentFragment();
+          Array.from(letter).forEach((char, i) => {
+            const span = document.createElement("span");
+            span.className = "wish-char";
+            span.setAttribute("aria-hidden", "true");
+            span.style.setProperty("--i", String(i));
+            span.textContent = char;
+            frag.appendChild(span);
+          });
+          wishText.appendChild(frag);
+        }
+        wishPanel.classList.add("is-visible");
+        scene.classList.add("has-wish");
+        hint.textContent = wishIndex === wishes.length - 1
+          ? "悄悄话都读完啦 · 再点一下可以重新读一遍 ✦"
+          : `继续点点看，第 ${String(wishIndex + 2).padStart(2, "0")} 封小惊喜等着你 ✦`;
+      }
+
+      scene.addEventListener("click", event => advance(event.clientX, event.clientY));
+      scene.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          advance();
+        }
+      });
+      musicToggle.addEventListener("click", event => {
+        event.stopPropagation();
+        music.toggle();
+      });
+      musicToggle.addEventListener("keydown", event => event.stopPropagation());
+      scene.tabIndex = 0;
+      scene.setAttribute("role", "button");
+      scene.setAttribute("aria-label", "点击或按回车键，打开生日祝福并逐段阅读星河来信");
+      let resizeTimer = 0;
+      window.addEventListener("resize", () => {
+        if (window.innerWidth === width && window.innerHeight === height) return;
+        window.clearTimeout(resizeTimer);
+        resizeTimer = window.setTimeout(resize, 120);
+      });
+      music.updateButton();
+      resize();
+      draw();
+    })();
+  </script>
+</body>
+</html>
